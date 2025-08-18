@@ -1,0 +1,10 @@
+spring:
+  data:
+    cassandra:
+      contact-points: localhost
+      port: 9042
+      keyspace-name: loan_ks
+      local-datacenter: datacenter1
+      username: cassandra
+      password: cassandra
+      schema-action: none
